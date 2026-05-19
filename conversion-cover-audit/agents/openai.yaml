@@ -1,0 +1,4 @@
+interface:
+  display_name: "转化型封面判断"
+  short_description: "校验转化型封面信息层级是否匹配传播目标和具体执行动作"
+  default_prompt: "Use $conversion-cover-audit to judge whether this cover’s visible information hierarchy matches my conversion goal, and give judgment only."
